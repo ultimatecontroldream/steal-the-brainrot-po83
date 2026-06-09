@@ -1,4 +1,4 @@
-#  
+#  steal the brainrot base automatic Scripts offers the most advanced steal the brainrot base Script, with speed and auto-upgrade. Perfect for
 
 
 
